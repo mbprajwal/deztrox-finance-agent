@@ -1,0 +1,10 @@
+@"
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+.DS_Store
+"@ | Out-File -Encoding utf8 .gitignore

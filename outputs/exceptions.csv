@@ -1,0 +1,13 @@
+type,record,severity,details
+DUPLICATE_INVOICE,INV-1027,high,Duplicate voucher row detected. Identical repeated rows are counted once in receivables.
+DUPLICATE_CUSTOMER_GSTIN,"C01, C13",medium,"GSTIN 27AAJFS2231K1Z3 is shared by multiple customer records. Provisional terms use the earliest customer code (C01, 30 days); confirm with CFO."
+AR_HISTORICAL_RECEIPTS_GAP,AR as of 2026-11-30,high,Only November bank statements were supplied. No July-October receipt history or Tally opening/outstanding balances were provided. The calculated receivables balance is provisional and may overstate older invoices if prior-period receipts exist.
+AMBIGUOUS_CUSTOMER_ALLOCATION,NSB-012,medium,"Customer identity suggests Om Sai Supermarkets, but amount does not uniquely identify an invoice. Candidate open invoices: INV-1023; INV-1045."
+POSSIBLE_DUPLICATE_PAYMENT,NSB-013,high,Invoice INV-1012 is already settled. This additional credit may be a duplicate payment or an unallocated advance.
+REFERENCE_CUSTOMER_CONFLICT,NSB-016,high,"Reference INV-1043 belongs to Nandi Foods Distribution, but bank description identifies Sai Krupa Enterprises. Amount and customer suggest INV-1034; human confirmation is required because the bank reference conflicts."
+HOLD_BANK_DETAILS_VERIFICATION,B-506,high,Vendor bank details changed recently. Independently verify through a previously known contact before payment. | CFO specifically requested this ₹1.64 lakh Sharma Packaging bill in Friday's run; verify bank details and reconcile the separate ₹1.64 lakh claim.
+HOLD_DUPLICATE,B-508,high,Duplicate vendor invoice number and amount appears on multiple bill records.
+HOLD_DUPLICATE,B-509,high,Duplicate vendor invoice number and amount appears on multiple bill records.
+HOLD_MISSING_APPROVAL,B-510,high,No approver is recorded on the bill.
+HOLD_GRN_DISCREPANCY,B-513,high,Goods receipt discrepancy: GRN 5120: 46 of 50 bags received. Quantity and payable amount need verification.
+HOLD_BANK_DETAILS_VERIFICATION,B-514,high,"Vendor bank details changed recently. Independently verify through a previously known contact before payment. | Additional Sharma Packaging bill is ₹98,000; it is separate from the CFO's ₹1.64 lakh claim."

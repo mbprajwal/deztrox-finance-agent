@@ -1,0 +1,11 @@
+customer_code,customer_name,total_outstanding,not_yet_due,1_30_days,31_60_days,61_90_days,90_plus_days
+C03,Metro FreshMart Retail Pvt Ltd,787500.0,472500.0,0.0,315000.0,0.0,0.0
+C05,Nandi Foods Distribution,147000.0,147000.0,0.0,0.0,0.0,0.0
+C01,Shree Balaji Traders,87150.0,34650.0,52500.0,0.0,0.0,0.0
+C11,Kaveri Mart LLP,67200.0,67200.0,0.0,0.0,0.0,0.0
+C10,Ganesh Wholesale,55760.0,55760.0,0.0,0.0,0.0,0.0
+C09,Vidarbha Trading Co,42000.0,18900.0,0.0,23100.0,0.0,0.0
+C08,Sai Krupa Enterprises,36750.0,36750.0,0.0,0.0,0.0,0.0
+C14,Om Sai Supermarkets,30500.0,15750.0,14750.0,0.0,0.0,0.0
+C06,Patil & Sons,28350.0,0.0,28350.0,0.0,0.0,0.0
+C04,Godavari Agencies,1680.0,0.0,1680.0,0.0,0.0,0.0

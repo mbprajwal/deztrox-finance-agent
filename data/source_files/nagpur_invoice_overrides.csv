@@ -1,0 +1,2 @@
+Invoice No,Date,Party Name,Party GSTIN,Invoice Total,Source File,Extraction Method,Verification Note
+NGP-0091,16-11-2026,Patil & Sons,27AAEFP6619M1ZR,31360.00,NGP-0091_scan.pdf,Manual visual transcription,Read from scanned invoice image; total and buyer GSTIN visually verified
